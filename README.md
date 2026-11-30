@@ -1,2 +1,2 @@
-# Goose-Patrol-Site-Assessment2
-Site for assessment 2 FCGeese Goose Patrol
+# goose_project.github.io
+Webpage for submitting the work done towards the goose game group project.
